@@ -1,7 +1,6 @@
 # Data Jobs Dashboard w/ Power Bi
 
-![Dashboard](<img width="1390" height="785" alt="dashboard png1" src="https://github.com/user-attachments/assets/6c98b469-1728-44e7-ad88-c6287d3075b4" />
-)
+![Dashboard](dashbord.png1.png)
 
 ## Introduction
 
@@ -31,12 +30,10 @@ Using a *real-world dataset of 2024 data science job postings* (including titles
 
 ### Page 1: High-Level Market Viwe
 
-![Dashboard](<img width="1390" height="785" alt="dashboard png1" src="https://github.com/user-attachments/assets/6c98b469-1728-44e7-ad88-c6287d3075b4" />
-)
+![Dashboard](dashbord.png1.png)
 
 This is your mission control for the data job market. It showcases key KPIs like total job count, median salaries, and top job titles to give you a quick understanding of what's happening in the job market at a glance.
 
-![Dashboard](<img width="1392" height="790" alt="dashboard png2" src="https://github.com/user-attachments/assets/db8b855d-5581-4478-a461-9595701a54b2" />
-)
+![Dashboard](dashbord.png2.png)
 
 This is the deep-dive page. From the main dashboard, you can drill through to this view to get specific details for a single job title, including salary ranges, work-from-home stats, top hiring plarforms, and a global map of job locations.
